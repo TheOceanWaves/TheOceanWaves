@@ -2,6 +2,6 @@
 
 # [OceanwaveBlog](https://theoceanwaves.github.io/OceanwaveBlog/)
 
-学习问答笔记站
+个人Blog
 
 </div>
